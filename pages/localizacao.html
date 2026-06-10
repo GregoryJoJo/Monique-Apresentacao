@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecNode - Minha Localização</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .map-bg {
+            background-color: #7890a8;
+            background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            flex-grow: 1; position: relative; display: flex; flex-direction: column; align-items: center; padding: 20px; justify-content: center;
+        }
+        .address-card {
+            background-color: white; width: 100%; border-radius: 20px; padding: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); z-index: 10; text-align: center;
+        }
+        .address-card i { color: var(--primary-blue); font-size: 30px; margin-bottom: 10px; }
+        .address-card h3 { font-size: 18px; color: var(--text-dark); margin-bottom: 5px; }
+        .address-card p { font-size: 14px; color: #4b5563; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header-profile" style="border-radius: 0;">
+            <h1 style="font-size: 20px;">RecNode</h1>
+            <a href="home.html" style="color: white; text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+        </header>
+
+        <div class="map-bg">
+            <i class="fa-solid fa-location-dot" style="font-size: 50px; color: var(--primary-blue); position: absolute; top: 30%;"></i>
+
+            <div class="address-card">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <h3>Endereço Principal</h3>
+                <p>Av. Cais do Apolo, 222 - Bairro do Recife<br>Recife - PE, 50030-220</p>
+                <button class="btn" style="background-color: var(--primary-blue-light);">EDITAR ENDEREÇO</button>
+            </div>
+            
+            <img src="../assets/Eva 01.png" alt="Robô Eva" style="width: 150px; z-index: 10; margin-top: 20px;">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecNode - Relatórios</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .filters {
+            display: flex; justify-content: space-between; padding: 10px 20px; font-size: 10px;
+        }
+        .filter-box {
+            background-color: #e5e7eb; padding: 5px 10px; border-radius: 5px; display: flex; align-items: center; gap: 5px; color: #4b5563; font-weight: bold;
+        }
+        .report-table {
+            width: calc(100% - 40px); margin: 0 auto 20px; border-collapse: collapse; background: #e5e7eb; border-radius: 10px; overflow: hidden; font-size: 11px; text-align: center;
+            position: relative; z-index: 2;
+        }
+        .report-table th, .report-table td {
+            border: 1px solid #1f2937; padding: 8px 5px; color: #1f2937; font-weight: bold;
+        }
+        .report-table th { background-color: #d1d5db; }
+        .status-complete { color: #10b981; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header-profile" style="border-radius: 0;">
+            <h1 style="font-size: 20px;">RecNode</h1>
+            <a href="home.html" style="color: white; text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+        </header>
+
+        <div style="padding: 15px 20px 5px; display: flex; justify-content: space-between; align-items: center;">
+            <div class="user-info" style="display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-circle-user" style="font-size: 35px; color: var(--primary-blue-light);"></i>
+                <div class="details">
+                    <p style="font-size: 12px; margin: 0; font-weight: bold; color: var(--text-dark);">Olá, Beatriz</p>
+                    <span style="font-size: 10px; color: #6b7280;"><i class="fa-solid fa-coins"></i> Tokens: 1200</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="padding: 10px 20px 10px;">
+            <p style="font-size: 14px; text-transform: uppercase;">RELATÓRIOS DE COLETA</p>
+            <h2 style="font-size: 20px; font-weight: 900; line-height: 1.1;">Histórico de Relatórios de Coleta RecNode</h2>
+        </div>
+
+        <div class="filters">
+            <div>
+                <p style="margin-bottom: 5px;">Filtra por Período</p>
+                <div class="filter-box"><i class="fa-regular fa-calendar"></i> Data e ov 2025/2026</div>
+            </div>
+            <div>
+                <p style="margin-bottom: 5px;">Filtrar por Status</p>
+                <div class="filter-box"><i class="fa-solid fa-arrow-down-short-wide"></i> Mostra completos</div>
+            </div>
+            <div>
+                <p style="margin-bottom: 5px;">Filtrar por Nº da Coleta</p>
+                <div class="filter-box" style="font-weight: normal;">Pesquisar por Nº da Coleta</div>
+            </div>
+        </div>
+
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Id da coleta</th>
+                    <th>Data e hora</th>
+                    <th>Material coletado</th>
+                    <th>Quantidade</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>20001</td>
+                    <td>23/12/25 15:00</td>
+                    <td>RecNode Médico</td>
+                    <td>160kg</td>
+                    <td>Completo <i class="fa-solid fa-circle-check status-complete"></i></td>
+                </tr>
+                <tr>
+                    <td>20002</td>
+                    <td>15/01/26 09:00</td>
+                    <td>RecNode Médico</td>
+                    <td>100kg</td>
+                    <td>Completo <i class="fa-solid fa-circle-check status-complete"></i></td>
+                </tr>
+                <tr>
+                    <td>20003</td>
+                    <td>23/02/26 17:00</td>
+                    <td>RecNode Médico</td>
+                    <td>99kg</td>
+                    <td>Completo <i class="fa-solid fa-circle-check status-complete"></i></td>
+                </tr>
+                <tr>
+                    <td>20004</td>
+                    <td>15/03/26 11:00</td>
+                    <td>RecNode Médico</td>
+                    <td>86kg</td>
+                    <td>Completo <i class="fa-solid fa-circle-check status-complete"></i></td>
+                </tr>
+                <tr>
+                    <td>20005</td>
+                    <td>23/04/26 12:00</td>
+                    <td>RecNode Médico</td>
+                    <td>86kg</td>
+                    <td>Completo <i class="fa-solid fa-circle-check status-complete"></i></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div style="padding: 0 20px; font-size: 12px; font-weight: bold;">
+            Resultados por páginas: <select style="border-radius: 3px; border: none; background: #e5e7eb; padding: 2px;"><option>01</option></select>
+        </div>
+
+        <div style="position: relative; flex-grow: 1;">
+            <img src="../assets/Eva 03.png" alt="Eva" style="width: 140px; position: absolute; bottom: 40px; right: 20px; z-index: 10;">
+            <div class="wave-bottom"></div>
+        </div>
+    </div>
+</body>
+</html>

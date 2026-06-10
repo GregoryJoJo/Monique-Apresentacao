@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecNode - Solicitar Coleta</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .map-bg {
+            background-color: #7890a8;
+            background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            flex-grow: 1;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .form-modal {
+            background-color: #eef2f6;
+            width: 100%;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            position: relative;
+            z-index: 10;
+        }
+        .form-modal h2 { color: var(--primary-blue); font-size: 22px; text-align: center; margin-bottom: 20px;}
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; font-size: 11px; color: #4b5563; font-weight: bold; margin-bottom: 5px;}
+        .form-group input, .form-group select {
+            width: 100%; padding: 10px; border-radius: 10px; border: none; background-color: #d1d5db; color: #6b7280; font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header-profile" style="border-radius: 0;">
+            <h1 style="font-size: 20px;">RecNode</h1>
+            <a href="home.html" style="color: white; text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+        </header>
+
+        <div class="map-bg">
+            <div class="form-modal">
+                <a href="home.html" style="color: #9ca3af; position: absolute; right: 20px; top: 20px; text-decoration: none; font-weight: bold;">X</a>
+                <h2>SOLICITAÇÃO DE COLETA</h2>
+                
+                <form action="home.html">
+                    <div class="form-group">
+                        <label>Selecione os itens de descarte:</label>
+                        <select><option>Selecione os itens</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Data e Horário para a coleta:</label>
+                        <input type="text" placeholder="dd | mm | aaaa          00:00">
+                    </div>
+                    <div class="form-group">
+                        <label>Informe o seu nome ou de sua empresa:</label>
+                        <input type="text" placeholder="Insira aqui seu nome ou de sua empresa">
+                    </div>
+                    <div class="form-group">
+                        <label>Quantidade média medida por KG:</label>
+                        <select><option>Selecione a quantidade média por kg</option></select>
+                    </div>
+                    <button type="submit" class="btn" style="background-color: var(--primary-blue-light);">CONFIRMAR SOLICITAÇÃO</button>
+                    <div style="width: 40px; height: 4px; background: #9ca3af; border-radius: 2px; margin: 15px auto 0;"></div>
+                </form>
+            </div>
+
+            <div class="speech-bubble" style="margin-top: 20px; z-index: 10;">
+                Agora selecione o tipo dos itens e o melhor horário para a coleta!
+            </div>
+            <img src="../assets/Eva 02.png" alt="Robô Eva" style="width: 150px; z-index: 10; margin-top: -10px;">
+        </div>
+    </div>
+</body>
+</html>

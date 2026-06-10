@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecNode - Cupons</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .coupon-list { padding: 20px; flex-grow: 1; z-index: 2; position: relative; }
+        .coupon-card { background: white; border-radius: 15px; display: flex; margin-bottom: 15px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border: 2px dashed #d1d5db; }
+        .coupon-value { background-color: var(--primary-purple); color: white; padding: 20px 15px; display: flex; flex-direction: column; justify-content: center; align-items: center; min-width: 90px; }
+        .coupon-value h2 { font-size: 24px; margin: 0; }
+        .coupon-value span { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        .coupon-details { padding: 15px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+        .coupon-details h4 { color: var(--text-dark); margin-bottom: 5px; font-size: 15px; }
+        .coupon-details p { color: #6b7280; font-size: 11px; margin-bottom: 10px; }
+        .coupon-code { background: #f3f4f6; padding: 5px 10px; border-radius: 5px; font-weight: bold; font-family: monospace; color: var(--primary-blue); font-size: 14px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="app-container" style="background-color: #f1f5f9;">
+        <header class="header-profile" style="border-radius: 0;">
+            <h1 style="font-size: 20px;">RecNode</h1>
+            <a href="home.html" style="color: white; text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+        </header>
+
+        <div style="padding: 20px 20px 0;">
+            <div style="background-color: white; padding: 15px; border-radius: 15px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+                <span style="font-weight: bold; color: var(--text-dark);"><i class="fa-solid fa-coins" style="color: #eab308; margin-right: 5px;"></i> Seus Tokens:</span>
+                <span style="font-weight: 900; font-size: 18px; color: var(--primary-blue);">1200</span>
+            </div>
+        </div>
+
+        <div class="coupon-list">
+            <div class="coupon-card">
+                <div class="coupon-value">
+                    <h2>15%</h2>
+                    <span>Desconto</span>
+                </div>
+                <div class="coupon-details">
+                    <h4>Marketplace RecNode</h4>
+                    <p>Válido para compras de lotes avulsos.</p>
+                    <div class="coupon-code">REC15OFF</div>
+                </div>
+            </div>
+
+            <div class="coupon-card">
+                <div class="coupon-value" style="background-color: var(--primary-blue-light);">
+                    <i class="fa-solid fa-truck" style="font-size: 24px; margin-bottom: 5px;"></i>
+                    <span>Grátis</span>
+                </div>
+                <div class="coupon-details">
+                    <h4>Frete Grátis</h4>
+                    <p>Isenção de taxa na próxima coleta.</p>
+                    <div class="coupon-code">FRETENODE</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="wave-bottom"></div>
+    </div>
+</body>
+</html>

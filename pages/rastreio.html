@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecNode - Rastreio</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .rastreio-header {
+            background-color: var(--header-blue); padding: 20px; color: white; display: flex; align-items: center; gap: 15px; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px;
+        }
+        .timeline {
+            padding: 30px; position: relative; margin-left: 20px;
+        }
+        .timeline::before {
+            content: ''; position: absolute; left: 44px; top: 30px; bottom: 80px; width: 2px; background-color: #1f2937;
+        }
+        .timeline-item {
+            position: relative; padding-left: 50px; margin-bottom: 60px;
+        }
+        .timeline-icon {
+            position: absolute; left: 0; top: -5px; width: 30px; height: 30px; background-color: var(--bg-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; z-index: 2;
+        }
+        .icon-green { background-color: #10b981; color: white; border: none; }
+        .icon-dot { width: 12px; height: 12px; background-color: white; border: 2px solid #d1d5db; left: 9px; top: 5px; }
+        .timeline-content h3 { font-size: 16px; color: #1f2937; margin-bottom: 2px; }
+        .timeline-content p { font-size: 13px; color: #6b7280; font-style: italic; }
+        
+        .action-buttons {
+            display: flex; gap: 10px; padding: 20px; background: #e2e8f0; border-top-left-radius: 20px; border-top-right-radius: 20px; margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header-profile" style="border-radius: 0;">
+            <h1 style="font-size: 20px;">RecNode</h1>
+            <a href="home.html" style="color: white; text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+        </header>
+
+        <div class="rastreio-header">
+            <img src="../assets/Eva 01.png" alt="Eva" style="width: 60px;">
+            <div>
+                <h2 style="font-size: 18px;">Número de rastreio</h2>
+                <p style="font-size: 14px; font-weight: bold;">BR6471287RND <span style="font-size: 10px; font-weight: normal; cursor: pointer;">Copiar</span></p>
+            </div>
+            <div class="user-info" style="margin-left: auto;">
+                <i class="fa-solid fa-circle-user" style="font-size: 30px;"></i>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-icon icon-green"><i class="fa-solid fa-check"></i></div>
+                <div class="timeline-content">
+                    <h3>Coleta Concluída</h3>
+                    <p>Coleta finalizada</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-icon icon-dot"></div>
+                <div class="timeline-content">
+                    <p>Coleta em Trânsito</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon icon-dot"></div>
+                <div class="timeline-content">
+                    <p>Coleta em Trânsito</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-truck"></i></div>
+                <div class="timeline-content">
+                    <h3>Saiu Para Coleta</h3>
+                    <p>Veículo em curso</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" style="margin-bottom: 0;">
+                <div class="timeline-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                <div class="timeline-content">
+                    <h3>Pedido Criado</h3>
+                    <p>Seu pedido foi criado</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn" style="margin-top: 0; font-size: 13px;">CONFIRMAR COLETA</button>
+            <button class="btn btn-purple" style="margin-top: 0; font-size: 13px;">CANCELAR COLETA</button>
+        </div>
+    </div>
+</body>
+</html>

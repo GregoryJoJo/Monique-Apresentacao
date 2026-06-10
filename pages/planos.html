@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecNode - Planos</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .plan-card {
+            background: #e5e7eb; border-radius: 10px; text-align: center; margin-bottom: 15px; overflow: hidden;
+        }
+        .plan-header { color: white; padding: 10px; font-weight: 900; font-size: 18px; }
+        .plan-body { padding: 15px; font-size: 12px; text-align: left; }
+        .plan-body p { margin-bottom: 10px; }
+        .plan-body i { color: #10b981; margin-right: 5px; font-size: 16px; }
+        .plan-price { font-weight: bold; color: var(--primary-blue); text-align: center; margin: 15px 0; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <div class="app-container" style="background-color: #f1f5f9;">
+        <header class="header-profile">
+            <h1 style="font-size: 20px;">RecNode</h1>
+            <a href="home.html" style="color: white; text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+        </header>
+
+        <h2 class="text-center" style="background: var(--primary-blue); color: white; margin: 20px; padding: 10px; border-radius: 20px; font-weight: 900;">PLANOS E ASSINATURAS</h2>
+
+        <div style="padding: 0 20px 20px;">
+            <div class="plan-card">
+                <div class="plan-header" style="background: #a855f7;">BASIC ❶</div>
+                <div class="plan-body">
+                    <p><i class="fa-solid fa-circle-check"></i> Módulo de agendamento clusterizado</p>
+                    <p><i class="fa-solid fa-circle-check"></i> Dashboard de Impacto Ambiental</p>
+                    <p><i class="fa-solid fa-circle-check"></i> Suporte via chat comercial</p>
+                    <div class="plan-price">R$: 149,90/MENSAL</div>
+                    <button class="btn" style="background: #a855f7; border-radius: 0;">ASSINE AGORA</button>
+                </div>
+            </div>
+            
+            <div class="plan-card">
+                <div class="plan-header" style="background: #eab308;">PREMIUM ❷</div>
+                <div class="plan-body">
+                    <p><i class="fa-solid fa-circle-check"></i> Gestão multi-filiais</p>
+                    <p><i class="fa-solid fa-circle-check"></i> Integração de API com o ERP</p>
+                    <div class="plan-price">R$: 600,00/MENSAL</div>
+                    <button class="btn" style="background: #eab308; border-radius: 0;">ASSINE AGORA</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
